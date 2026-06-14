@@ -1,0 +1,45 @@
+
+body 
+    {
+        font-family: Arial, sans-serif;
+        text-align: center; 
+        margin: 40px auto; 
+        max-width: 1000px; 
+        
+        
+        background-color: #fdfdfd; /* Cor de fundo padrão */
+        background-image: url('images.png'); 
+        background-repeat: no-repeat; /* Impede que a logo fique se multiplicando */
+        background-position: center center; /* Centraliza a logo no meio da tela */
+        background-attachment: fixed; /* Deixa a logo parada no fundo mesmo se rolar a página */
+        background-size: 25%; /* Tamanho da logo */
+    } 
+
+
+/* Regra específica para centralizar as tabelas */
+table 
+        {
+            margin: 0 auto; 
+            background-color: white;
+        }
+
+/* Regra para os formulários ficarem centralizados*/
+form 
+    {
+        display: inline-block; /* Faz o formulário obedecer a centralização do body */
+        text-align: left; /* Mantém as caixinhas alinhadas à esquerda */
+        background-color: white;
+        padding: 25px;
+        border: 1px solid #ddd;
+        border-radius: 8px; /* Deixa as bordas arredondadas */
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05); /* Uma sombrinha */
+    }
+
+/* regra para os botões */
+button 
+    {
+        padding: 8px 15px;  /* Espaçamento interno do botão */
+        border-radius: 4px; /* Borda arredondada */
+        border: 1px solid #ccc; /* Borda cinza clara */
+        cursor: pointer;
+    }
